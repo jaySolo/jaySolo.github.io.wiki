@@ -5,7 +5,6 @@ This is the wiki for [my personal website](jaySolo.github.io). It talks about it
 
 ### Contents
 * [[What is jaySolo.github.io?|]]
-* [[Frameworks and Dependancies|]]
 * [[Features|]]
 * [[Roadmap|]]
 
